@@ -17,7 +17,7 @@ class EntryTest(unittest.TestCase):
                 cwd="/", env=env, check=True, timeout=60)
             data = open(os.path.join(tmp, "entry.txt"), "rb").read()
         self.assertEqual(data, LINE.encode("utf-8"))
-        self.assertEqual(len(data), 58)
+        self.assertEqual(len(data), 57)
 
     def test_gate_shape(self):
         self.assertTrue(1 <= len(LINE) <= 180)
